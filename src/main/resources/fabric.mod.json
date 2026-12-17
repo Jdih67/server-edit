@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "serveredit",
+  "version": "${version}",
+  "name": "Server List Edit",
+  "description": "Select and delete several servers at once.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.serveredit.ServerEditClient"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
